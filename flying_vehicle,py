@@ -16,3 +16,31 @@ while altitude>0:
    time.sleep(1)
 
 print("Landed safely.")
+
+import time
+
+battery = 120   # minutes restantes
+altitude = 0
+
+print("Takeoff!")
+while altitude < 10:
+    altitude += 2
+    print("Altitude:", altitude, "m")
+    time.sleep(1)
+
+while battery > 5:
+    print("Battery:", battery, "min left")
+
+    if battery == 45:
+        print("WARNING: 45 minutes left! Plan your landing.")
+
+    battery -= 1
+    time.sleep(0.1)   # 0.1 seconde = 1 minute simulée
+
+print("CRITICAL: 5 minutes left! Automatic landing.")
+while altitude > 0:
+    altitude -= 2
+    print("Altitude:", altitude, "m")
+    time.sleep(1)
+
+print("Landed safely.")
