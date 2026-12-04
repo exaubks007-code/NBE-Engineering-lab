@@ -1,3 +1,3 @@
-print("Welcom to NBE Engineering lab!")
+print("Welcome to NBE Engineering lab!")
 print("My journey into robotics starts here.")
-print("Buuilding intelligent vehicles.")
+print("Building intelligent vehicles.")
