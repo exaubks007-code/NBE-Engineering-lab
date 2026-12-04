@@ -1,0 +1,18 @@
+import time
+
+altitude=
+
+print("Takeoff!")
+while altitude < 10:
+  altitude +=2
+  print("Altitude:",altitude,"m")
+  time.sleep(1)
+print("Hovering...")
+time.sleep(3)
+print("Landing...")
+while altitude>0:
+   altitude-=2
+   print("Altitude:",altitude,"m")
+   time.sleep(1)
+
+print("Landed safely.")
